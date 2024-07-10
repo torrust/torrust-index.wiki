@@ -16,6 +16,7 @@ This document outlines the release plan for Torrust Index version 3.0.0. The rel
 Grouped releases:
 
 - Torrust Tracker: https://github.com/torrust/torrust-tracker/wiki/Releases#v300
+- Torrust Index GUI: https://github.com/torrust/torrust-index-gui/wiki/Releases#v300
 
 #### 2. Objectives
 
