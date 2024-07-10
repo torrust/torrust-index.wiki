@@ -77,6 +77,9 @@ Example: 1.0.0-alpha < 1.0.0-alpha.1 < 1.0.0-alpha.beta < 1.0.0-beta < 1.0.0-bet
 We are not currently distributing packages. We are only building docker images for the `x86_64-unknown-linux-musl` architecture.
 Images are generated automatically.
 
+- Ensure the docker image is published and working.
+- GitHub release.
+
 ##### 5.2. Documentation
 
 - Ensure all new features are documented.
